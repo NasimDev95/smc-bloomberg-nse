@@ -1,0 +1,13 @@
+{
+  "name": "nse-orderblock-backend",
+  "version": "1.0.0",
+  "description": "Free live NSE, Crypto & Commodity proxy server for NSE OrderBlock Terminal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
